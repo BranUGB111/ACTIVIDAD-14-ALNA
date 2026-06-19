@@ -1,0 +1,89 @@
+{
+  "intents": [
+    {
+      "tag": "saludo",
+      "patterns": ["hola", "buenos dias", "buenas tardes", "buenas noches"],
+      "responses": ["Hola, ¿cómo puedo ayudarte?"]
+    },
+    {
+      "tag": "presentacion",
+      "patterns": ["quien eres", "como te llamas"],
+      "responses": ["Soy un chatbot desarrollado con Python y Flask. Mi función es ayudarte a resolver dudas."]
+    },
+    {
+      "tag": "servicios",
+      "patterns": ["que servicios ofrecen", "que hacen", "cuales son sus servicios"],
+      "responses": ["Ofrecemos asesoría informática y desarrollo web."]
+    },
+    {
+      "tag": "ubicacion",
+      "patterns": ["donde estan ubicados", "donde se encuentran", "ubicacion"],
+      "responses": ["Nos encontramos en Tepic, Nayarit."]
+    },
+    {
+      "tag": "horario",
+      "patterns": [
+        "cual es su horario",
+        "a que hora abren",
+        "horario"
+      ],
+      "responses": [
+        "Nuestro horario es de lunes a viernes de 8:00 a.m. a 4:00 p.m."
+      ]
+    },
+    {
+      "tag": "telefono",
+      "patterns": [
+        "telefono",
+        "cual es su telefono",
+        "numero de telefono",
+        "contacto"
+      ],
+      "responses": [
+        "Puedes comunicarte al 311-123-4567."
+      ]
+    },
+    {
+      "tag": "comunicacion",
+      "patterns": [
+        "como puedo comunicarme",
+        "como los contacto"
+      ],
+      "responses": [
+        "Puedes comunicarte al 311-123-4567 o escribirnos por correo electrónico."
+      ]
+    },
+    {
+      "tag": "correo",
+      "patterns": [
+        "correo",
+        "correo electronico",
+        "email"
+      ],
+      "responses": [
+        "Puedes escribirnos a contacto@empresa.com."
+      ]
+    },
+    {
+      "tag": "gracias",
+      "patterns": [
+        "gracias",
+        "muchas gracias"
+      ],
+      "responses": [
+        "De nada, estoy para ayudarte."
+      ]
+    },
+    {
+      "tag": "despedida",
+      "patterns": [
+        "adios",
+        "hasta luego",
+        "nos vemos"
+      ],
+      "responses": [
+        "Hasta luego, que tengas un excelente día."
+      ]
+    }
+  ]
+}
